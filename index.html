@@ -212,7 +212,7 @@ function sortedMembers(){return[...members.entries()].sort((a,b)=>(a[1].at||0)-(
 
 function renderCount(){
   const t=now();let txt='';
-  if(t.m===11&&t.d<25){const n=25-t.d;txt=`${n} ${n===1?'sleep':'sleeps'} until Christmas`}
+  if(t.m===11&&t.d<25){const n=25-t.d;txt=`${n} ${n===1?'night':'nights'} until Christmas`}
   else if(t.m===11&&t.d===25)txt='Merry Christmas!';
   $('#count').textContent=txt;
 }
